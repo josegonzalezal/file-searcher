@@ -180,5 +180,3 @@ src/main/java/com/josegonzalezal/filesearcher/
     ├── MainFrame.java
     └── ThemePalette.java
 ```
-
-&copy; - By [tachystau](https://github.com/tachystau) & [josegonzalezal](https://github.com/josegonzalezal)
