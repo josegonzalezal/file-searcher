@@ -157,7 +157,7 @@ Set **Mode** to **Find Duplicates** to locate duplicate files across your target
 
 ## Project Structure
 
-```text
+```project_tree
 src/main/java/com/josegonzalezal/filesearcher/
 ├── MainApp.java
 ├── config/
